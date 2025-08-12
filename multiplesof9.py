@@ -78,6 +78,5 @@ def analyze_and_save(n):
 
 
 if __name__ == '__main__':
-    # Set the upper limit for the calculation
-    N_LIMIT = 100_000 # Let's do 100,000 for this example
+    N_LIMIT = 100_000
     analyze_and_save(N_LIMIT)
